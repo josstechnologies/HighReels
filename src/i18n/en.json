@@ -319,5 +319,32 @@
     "security": "Someone recently attempted to access your account.",
     "time2h": "2h",
     "time3w": "3w"
+  },
+  "create": {
+    "close": "Close",
+    "addSound": "Add Music",
+    "selfEdit": "Self-Edit",
+    "makeup": "Makeup",
+    "anonymous": "Anonymous",
+    "post": "Post",
+    "director": "Director camera",
+    "build": "Build",
+    "flip": "Flip camera",
+    "flash": "Flash",
+    "timer": "Timer",
+    "layout": "Layout",
+    "speed": "Speed",
+    "speedHint": "Choose playback speed for your video",
+    "aspect": "Frame size",
+    "gallery": "Gallery",
+    "photo": "Photo",
+    "video": "Video",
+    "text": "Text",
+    "countdown": "Countdown",
+    "videoDuration": "Video Duration",
+    "done": "Done",
+    "comingSoon": "{{mode}} mode is coming soon.",
+    "cameraPermission": "Camera access is needed to create.",
+    "grant": "Grant permission"
   }
 }

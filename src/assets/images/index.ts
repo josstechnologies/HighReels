@@ -8,5 +8,6 @@ export const IMAGES = {
   snapchat: require('./snapchat.png'),
   sms: require('./sms.png'),
   repost: require('./repost.png'),
+  createGallery: require('./create-gallery.png'),
 };
 

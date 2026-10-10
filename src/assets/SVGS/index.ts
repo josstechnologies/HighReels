@@ -12,6 +12,19 @@ import {BackArrow} from './BackArrow';
 import {Block} from './Block';
 import {Bookmark} from './Bookmark';
 import {Camera} from './Camera';
+import {CGallery} from './Collage/CGallary';
+import {FiveTile} from './Collage/FiveTile';
+import {FourTile} from './Collage/FourTile';
+import {SixTile} from './Collage/SixTile';
+import {ThreeTile} from './Collage/ThreeTile';
+import {ThreeVerTile} from './Collage/ThreeVerTile';
+import {TwoTile} from './Collage/TwoTile';
+import {CreateLayout} from './Create/CreateLayout';
+import {CreateMusic} from './Create/CreateMusic';
+import {Flash} from './Create/Flash';
+import {FrontBack} from './Create/FrontBack';
+import {Speed} from './Create/Speed';
+import {VideoSize} from './Create/VideoSize';
 import {Campaign} from './Campaign';
 import {Caption} from './Caption';
 import {Chat} from './Chat';
@@ -210,6 +223,19 @@ export const SVGS = {
   Bookmark,
   Camera,
   CameraSquare,
+  CGallery,
+  FiveTile,
+  FourTile,
+  SixTile,
+  ThreeTile,
+  ThreeVerTile,
+  TwoTile,
+  CreateLayout,
+  CreateMusic,
+  Flash,
+  FrontBack,
+  Speed,
+  VideoSize,
   Campaign,
   Caption,
   Chat,

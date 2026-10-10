@@ -319,5 +319,32 @@
     "security": "Quelqu'un a récemment tenté d'accéder à votre compte.",
     "time2h": "2 h",
     "time3w": "3 sem."
+  },
+  "create": {
+    "close": "Fermer",
+    "addSound": "Ajouter une musique",
+    "selfEdit": "Auto-édition",
+    "makeup": "Maquillage",
+    "anonymous": "Anonyme",
+    "post": "Post",
+    "director": "Caméra réalisateur",
+    "build": "Créer",
+    "flip": "Retourner la caméra",
+    "flash": "Flash",
+    "timer": "Minuteur",
+    "layout": "Disposition",
+    "speed": "Vitesse",
+    "speedHint": "Choisissez la vitesse de lecture de votre vidéo",
+    "aspect": "Format",
+    "gallery": "Galerie",
+    "photo": "Photo",
+    "video": "Vidéo",
+    "text": "Texte",
+    "countdown": "Compte à rebours",
+    "videoDuration": "Durée de la vidéo",
+    "done": "Terminé",
+    "comingSoon": "Le mode {{mode}} arrive bientôt.",
+    "cameraPermission": "L'accès à la caméra est nécessaire pour créer.",
+    "grant": "Autoriser"
   }
 }
